@@ -19,12 +19,12 @@ I'm Currently focused on learning new languages and frameworks
   <img src="https://luau.org/_astro/luau-logo.DU3ngeWd.svg" alt="luau-logo" width="50" height="50">
 </a>
 
-# Projects I May Finish (one day) :pray:
-[**TurnBased RogueLike**](https://github.com/Simbaplays/TBRLT)
-
-TO BE WORKED
 
 # Projects I Contributed :angel:
+
+[**Worms like game**](https://github.com/besukes/worms-li1)
+A Worms like game made with Haskell with the usage of Gloss for graphics.
+Game was made for LI1 final project.
 
 <a href="https://github.com/besukes/Simple-Simon-C">
   <img src="https://github.com/besukes/Simple-Simon-C/blob/main/assets/Logo.png?raw=true" alt="SSCLOGO" width="80">
